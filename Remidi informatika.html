@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ujian Informatika Interaktif</title>
+
+<style>
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#eef2f7;
+    margin:0;
+    padding:20px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:#ffffff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+h1,h2{
+    text-align:center;
+    color:#0b5394;
+}
+
+.info{
+    margin-bottom:20px;
+}
+
+label{
+    font-weight:bold;
+}
+
+input[type=text]{
+    width:100%;
+    padding:10px;
+    margin:8px 0 15px;
+    border-radius:8px;
+    border:1px solid #999;
+    font-size:16px;
+}
+
+.question{
+    background:#f8f9fa;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:10px;
+    border-left:5px solid #0b75d1;
+}
+
+.question p{
+    font-weight:bold;
+}
+
+.option{
+    display:block;
+    margin:8px 0;
+    font-weight:normal;
+}
+
+button{
+    background:#0b75d1;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#055aa3;
+}
+
+#result{
+    margin-top:20px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<div class="container">
+
+<h1>UJIAN INFORMATIKA</h1>
+<h2>Pilihan Ganda Interaktif</h2>
+
+
+<div class="info">
+
+<label>Nama Siswa</label>
+<input type="text" id="nama" placeholder="Masukkan nama lengkap">
+
+<label>Kelas</label>
+<input type="text" id="kelas" placeholder="Masukkan kelas">
+
+</div>
+
+
+<form id="quiz">
+
+
+<!-- SOAL 1 -->
+<div class="question">
+<p>1. Sistem bilangan yang menggunakan angka 0 sampai 9 disebut...</p>
+
+<label class="option">
+<input type="radio" name="q1" value="A">
+A. Biner
+</label>
+
+<label class="option">
+<input type="radio" name="q1" value="B">
+B. Oktal
+</label>
+
+<label class="option">
+<input type="radio" name="q1" value="C">
+C. Desimal
+</label>
+
+<label class="option">
+<input type="radio" name="q1" value="D">
+D. Heksadesimal
+</label>
+
+<label class="option">
+<input type="radio" name="q1" value="E">
+E. Boolean
+</label>
+</div>
+
+
+<!-- SOAL 2 -->
+<div class="question">
+<p>2. Sistem bilangan yang paling banyak digunakan komputer adalah...</p>
+
+<label class="option">
+<input type="radio" name="q2" value="A">
+A. Biner
+</label>
+
+<label class="option">
+<input type="radio" name="q2" value="B">
+B. Desimal
+</label>
+
+<label class="option">
+<input type="radio" name="q2" value="C">
+C. Oktal
+</label>
+
+<label class="option">
+<input type="radio" name="q2" value="D">
+D. Romawi
+</label>
+
+<label class="option">
+<input type="radio" name="q2" value="E">
+E. Pecahan
+</label>
+</div>
+
+
+<!-- SOAL 3 -->
+<div class="question">
+<p>3. Bilangan 7,34 dibulatkan ke satuan terdekat menjadi...</p>
+
+<label class="option">
+<input type="radio" name="q3" value="A">
+A. 6
+</label>
+
+<label class="option">
+<input type="radio" name="q3" value="B">
+B. 7
+</label>
+
+<label class="option">
+<input type="radio" name="q3" value="C">
+C. 8
+</label>
+
+<label class="option">
+<input type="radio" name="q3" value="D">
+D. 7,3
+</label>
+
+<label class="option">
+<input type="radio" name="q3" value="E">
+E. 7,4
+</label>
+</div>
+
+
+<!-- SOAL 4 -->
+<div class="question">
+<p>4. Bilangan 9,851 dibulatkan satu angka di belakang koma menjadi...</p>
+
+<label class="option">
+<input type="radio" name="q4" value="A">
+A. 9,5
+</label>
+
+<label class="option">
+<input type="radio" name="q4" value="B">
+B. 9,8
+</label>
+
+<label class="option">
+<input type="radio" name="q4" value="C">
+C. 9,9
+</label>
+
+<label class="option">
+<input type="radio" name="q4" value="D">
+D. 10
+</label>
+
+<label class="option">
+<input type="radio" name="q4" value="E">
+E. 9,81
+</label>
+</div>
+
+
+<!-- SOAL 5 -->
+<div class="question">
+<p>5. Bilangan 3,1569 dibulatkan dua angka di belakang koma menjadi...</p>
+
+<label class="option">
+<input type="radio" name="q5" value="A">
+A. 3,15
+</label>
+
+<label class="option">
+<input type="radio" name="q5" value="B">
+B. 3,16
+</label>
+
+<label class="option">
+<input type="radio" name="q5" value="C">
+C. 3,10
+</label>
+
+<label class="option">
+<input type="radio" name="q5" value="D">
+D. 3,20
+</label>
+
+<label class="option">
+<input type="radio" name="q5" value="E">
+E. 3,06
+</label>
+</div>
+
+
+<!-- SOAL 6 -->
+<div class="question">
+<p>6. Hasil konversi bilangan 78 desimal ke biner adalah...</p>
+
+<label class="option">
+<input type="radio" name="q6" value="A">
+A. 1001110
+</label>
+
+<label class="option">
+<input type="radio" name="q6" value="B">
+B. 1010000
+</label>
+
+<label class="option">
+<input type="radio" name="q6" value="C">
+C. 1111000
+</label>
+
+<label class="option">
+<input type="radio" name="q6" value="D">
+D. 1101110
+</label>
+
+<label class="option">
+<input type="radio" name="q6" value="E">
+E. 1001000
+</label>
+</div>
+
+
+<!-- SOAL 7 -->
+<div class="question">
+<p>7. Hasil konversi bilangan 287 desimal ke biner adalah...</p>
+
+<label class="option">
+<input type="radio" name="q7" value="A">
+A. 100011111
+</label>
+
+<label class="option">
+<input type="radio" name="q7" value="B">
+B. 1000111111
+</label>
+
+<label class="option">
+<input type="radio" name="q7" value="C">
+C. 100111111
+</label>
+
+<label class="option">
+<input type="radio" name="q7" value="D">
+D. 110011111
+</label>
+
+<label class="option">
+<input type="radio" name="q7" value="E">
+E. 111000111
+</label>
+</div>
+
+<!-- SOAL 8 -->
+<div class="question">
+<p>8. Hasil konversi bilangan 255 desimal ke heksadesimal adalah...</p>
+
+<label class="option">
+<input type="radio" name="q8" value="A">
+A. FE
+</label>
+
+<label class="option">
+<input type="radio" name="q8" value="B">
+B. FF
+</label>
+
+<label class="option">
+<input type="radio" name="q8" value="C">
+C. EF
+</label>
+
+<label class="option">
+<input type="radio" name="q8" value="D">
+D. F0
+</label>
+
+<label class="option">
+<input type="radio" name="q8" value="E">
+E. AA
+</label>
+</div>
+
+<!-- SOAL 9 -->
+<div class="question">
+<p>9. Hasil konversi bilangan biner 100110₂ ke desimal adalah...</p>
+
+<label class="option">
+<input type="radio" name="q9" value="A">
+A. 36
+</label>
+
+<label class="option">
+<input type="radio" name="q9" value="B">
+B. 38
+</label>
+
+<label class="option">
+<input type="radio" name="q9" value="C">
+C. 40
+</label>
+
+<label class="option">
+<input type="radio" name="q9" value="D">
+D. 42
+</label>
+
+<label class="option">
+<input type="radio" name="q9" value="E">
+E. 44
+</label>
+</div>
+
+<!-- SOAL 10 -->
+<div class="question">
+<p>10. Hasil konversi bilangan heksadesimal C5D₁₆ ke desimal adalah...</p>
+
+<label class="option">
+<input type="radio" name="q10" value="A">
+A. 3165
+</label>
+
+<label class="option">
+<input type="radio" name="q10" value="B">
+B. 3150
+</label>
+
+<label class="option">
+<input type="radio" name="q10" value="C">
+C. 3180
+</label>
+
+<label class="option">
+<input type="radio" name="q10" value="D">
+D. 3205
+</label>
+
+<label class="option">
+<input type="radio" name="q10" value="E">
+E. 3125
+</label>
+</div>
+
+<!-- SOAL 11 -->
+<div class="question">
+<p>11. Teknik untuk menyelesaikan masalah dengan membagi masalah besar menjadi bagian kecil disebut...</p>
+
+<label class="option">
+<input type="radio" name="q11" value="A">
+A. Abstraksi
+</label>
+
+<label class="option">
+<input type="radio" name="q11" value="B">
+B. Algoritma
+</label>
+
+<label class="option">
+<input type="radio" name="q11" value="C">
+C. Dekomposisi
+</label>
+
+<label class="option">
+<input type="radio" name="q11" value="D">
+D. Debugging
+</label>
+
+<label class="option">
+<input type="radio" name="q11" value="E">
+E. Enkripsi
+</label>
+</div>
+
+
+<!-- SOAL 12 -->
+<div class="question">
+<p>12. Langkah awal dalam problem solving adalah...</p>
+
+<label class="option">
+<input type="radio" name="q12" value="A">
+A. Membuat solusi
+</label>
+
+<label class="option">
+<input type="radio" name="q12" value="B">
+B. Mengidentifikasi masalah
+</label>
+
+<label class="option">
+<input type="radio" name="q12" value="C">
+C. Mengevaluasi hasil
+</label>
+
+<label class="option">
+<input type="radio" name="q12" value="D">
+D. Menguji program
+</label>
+
+<label class="option">
+<input type="radio" name="q12" value="E">
+E. Membuat laporan
+</label>
+</div>
+
+
+<!-- SOAL 13 -->
+<div class="question">
+<p>13. Menggoreng telur mata sapi dengan urutan langkah yang benar merupakan contoh...</p>
+
+<label class="option">
+<input type="radio" name="q13" value="A">
+A. Sistem bilangan
+</label>
+
+<label class="option">
+<input type="radio" name="q13" value="B">
+B. Algoritma
+</label>
+
+<label class="option">
+<input type="radio" name="q13" value="C">
+C. Jaringan komputer
+</label>
+
+<label class="option">
+<input type="radio" name="q13" value="D">
+D. Database
+</label>
+
+<label class="option">
+<input type="radio" name="q13" value="E">
+E. Kompresi data
+</label>
+</div>
+
+
+<!-- SOAL 14 -->
+<div class="question">
+<p>14. Pseudocode digunakan untuk...</p>
+
+<label class="option">
+<input type="radio" name="q14" value="A">
+A. Menggambar foto
+</label>
+
+<label class="option">
+<input type="radio" name="q14" value="B">
+B. Menulis langkah penyelesaian masalah dengan bahasa sederhana
+</label>
+
+<label class="option">
+<input type="radio" name="q14" value="C">
+C. Menghitung kapasitas harddisk
+</label>
+
+<label class="option">
+<input type="radio" name="q14" value="D">
+D. Menghubungkan internet
+</label>
+
+<label class="option">
+<input type="radio" name="q14" value="E">
+E. Membuat virus komputer
+</label>
+</div>
+
+
+<!-- SOAL 15 -->
+<div class="question">
+<p>15. Diagram alur yang menggunakan simbol untuk menunjukkan langkah kerja disebut...</p>
+
+<label class="option">
+<input type="radio" name="q15" value="A">
+A. Flowchart
+</label>
+
+<label class="option">
+<input type="radio" name="q15" value="B">
+B. Spreadsheet
+</label>
+
+<label class="option">
+<input type="radio" name="q15" value="C">
+C. Browser
+</label>
+
+<label class="option">
+<input type="radio" name="q15" value="D">
+D. Database
+</label>
+
+<label class="option">
+<input type="radio" name="q15" value="E">
+E. Server
+</label>
+</div>
+
+
+<!-- SOAL 16 -->
+<div class="question">
+<p>16. Tujuan utama dari problem solving adalah...</p>
+
+<label class="option">
+<input type="radio" name="q16" value="A">
+A. Membuat masalah menjadi lebih rumit
+</label>
+
+<label class="option">
+<input type="radio" name="q16" value="B">
+B. Menyelesaikan masalah dengan langkah yang tepat
+</label>
+
+<label class="option">
+<input type="radio" name="q16" value="C">
+C. Menghafal semua masalah
+</label>
+
+<label class="option">
+<input type="radio" name="q16" value="D">
+D. Membuat program tanpa perencanaan
+</label>
+
+<label class="option">
+<input type="radio" name="q16" value="E">
+E. Menghapus semua data
+</label>
+</div>
+
+
+<!-- SOAL 17 -->
+<div class="question">
+<p>17. Pada teknik pengenalan pola (pattern recognition), kita mencari...</p>
+
+<label class="option">
+<input type="radio" name="q17" value="A">
+A. Perbedaan yang tidak berhubungan
+</label>
+
+<label class="option">
+<input type="radio" name="q17" value="B">
+B. Kesamaan atau pola dari suatu masalah
+</label>
+
+<label class="option">
+<input type="radio" name="q17" value="C">
+C. Banyaknya komputer
+</label>
+
+<label class="option">
+<input type="radio" name="q17" value="D">
+D. Nama pembuat program
+</label>
+
+<label class="option">
+<input type="radio" name="q17" value="E">
+E. Jenis kabel jaringan
+</label>
+</div>
+
+
+<!-- SOAL 18 -->
+<div class="question">
+<p>18. Pola bilangan 2, 6, 12, 20, 30, 42, ..., ... adalah...</p>
+
+<label class="option">
+<input type="radio" name="q18" value="A">
+A. 56, 72
+</label>
+
+<label class="option">
+<input type="radio" name="q18" value="B">
+B. 56, 70
+</label>
+
+<label class="option">
+<input type="radio" name="q18" value="C">
+C. 54, 72
+</label>
+
+<label class="option">
+<input type="radio" name="q18" value="D">
+D. 58, 74
+</label>
+
+<label class="option">
+<input type="radio" name="q18" value="E">
+E. 60, 78
+</label>
+</div>
+
+
+<!-- SOAL 19 -->
+<div class="question">
+<p>19. Pola bilangan 2, 2, 4, 6, 10, 16, 26, ..., ... adalah...</p>
+
+<label class="option">
+<input type="radio" name="q19" value="A">
+A. 42, 68
+</label>
+
+<label class="option">
+<input type="radio" name="q19" value="B">
+B. 42, 62
+</label>
+
+<label class="option">
+<input type="radio" name="q19" value="C">
+C. 40, 64
+</label>
+
+<label class="option">
+<input type="radio" name="q19" value="D">
+D. 44, 70
+</label>
+
+<label class="option">
+<input type="radio" name="q19" value="E">
+E. 46, 72
+</label>
+</div>
+
+
+<!-- SOAL 20 -->
+<div class="question">
+<p>20. Pola bilangan 2, 3, 1, 4, 0, 5, -1, 6, ..., ... adalah...</p>
+
+<label class="option">
+<input type="radio" name="q20" value="A">
+A. 7, -2
+</label>
+
+<label class="option">
+<input type="radio" name="q20" value="B">
+B. 8, -3
+</label>
+
+<label class="option">
+<input type="radio" name="q20" value="C">
+C. 7, -1
+</label>
+
+<label class="option">
+<input type="radio" name="q20" value="D">
+D. 9, -2
+</label>
+
+<label class="option">
+<input type="radio" name="q20" value="E">
+E. 8, -1
+</label>
+</div>
+
+<!-- SOAL 21 -->
+<div class="question">
+<p>21. Pola huruf A, B, D, G, K, ..., ... adalah...</p>
+
+<label class="option">
+<input type="radio" name="q21" value="A">
+A. P, U
+</label>
+
+<label class="option">
+<input type="radio" name="q21" value="B">
+B. L, P
+</label>
+
+<label class="option">
+<input type="radio" name="q21" value="C">
+C. L, Q
+</label>
+
+<label class="option">
+<input type="radio" name="q21" value="D">
+D. M, Q
+</label>
+
+<label class="option">
+<input type="radio" name="q21" value="E">
+E. O, R
+</label>
+</div>
+
+
+<!-- SOAL 22 -->
+<div class="question">
+<p>22. Pola huruf A, B, C, E, H, K, N, ..., ... adalah...</p>
+
+<label class="option">
+<input type="radio" name="q22" value="A">
+A. Q, T
+</label>
+
+<label class="option">
+<input type="radio" name="q22" value="B">
+B. P, R
+</label>
+
+<label class="option">
+<input type="radio" name="q22" value="C">
+C. P, Q
+</label>
+
+<label class="option">
+<input type="radio" name="q22" value="D">
+D. Q, R
+</label>
+
+<label class="option">
+<input type="radio" name="q22" value="E">
+E. R, S
+</label>
+</div>
+
+
+<!-- SOAL 23 -->
+<div class="question">
+<p>23. Dalam algoritma, langkah-langkah harus ditulis secara...</p>
+
+<label class="option">
+<input type="radio" name="q23" value="A">
+A. Acak dan bebas
+</label>
+
+<label class="option">
+<input type="radio" name="q23" value="B">
+B. Berurutan dan logis
+</label>
+
+<label class="option">
+<input type="radio" name="q23" value="C">
+C. Sulit dipahami
+</label>
+
+<label class="option">
+<input type="radio" name="q23" value="D">
+D. Menggunakan bahasa asing saja
+</label>
+
+<label class="option">
+<input type="radio" name="q23" value="E">
+E. Tanpa aturan
+</label>
+</div>
+
+
+<!-- SOAL 24 -->
+<div class="question">
+<p>24. Salah satu manfaat menggunakan flowchart adalah...</p>
+
+<label class="option">
+<input type="radio" name="q24" value="A">
+A. Membuat langkah kerja lebih mudah dipahami
+</label>
+
+<label class="option">
+<input type="radio" name="q24" value="B">
+B. Menambah ukuran file
+</label>
+
+<label class="option">
+<input type="radio" name="q24" value="C">
+C. Menghilangkan data komputer
+</label>
+
+<label class="option">
+<input type="radio" name="q24" value="D">
+D. Memperlambat program
+</label>
+
+<label class="option">
+<input type="radio" name="q24" value="E">
+E. Mengubah perangkat keras
+</label>
+</div>
+
+
+<!-- SOAL 25 -->
+<div class="question">
+<p>25. Tahap setelah mengenali masalah dalam problem solving adalah...</p>
+
+<label class="option">
+<input type="radio" name="q25" value="A">
+A. Membuat rencana penyelesaian
+</label>
+
+<label class="option">
+<input type="radio" name="q25" value="B">
+B. Menghapus masalah
+</label>
+
+<label class="option">
+<input type="radio" name="q25" value="C">
+C. Membeli perangkat baru
+</label>
+
+<label class="option">
+<input type="radio" name="q25" value="D">
+D. Menyalin pekerjaan orang lain
+</label>
+
+<label class="option">
+<input type="radio" name="q25" value="E">
+E. Mengabaikan masalah
+</label>
+</div>
+
+
+<!-- SOAL 26 -->
+<div class="question">
+<p>26. Teknik berpikir komputasional yang mengambil informasi penting dan mengabaikan hal yang tidak diperlukan disebut...</p>
+
+<label class="option">
+<input type="radio" name="q26" value="A">
+A. Abstraksi
+</label>
+
+<label class="option">
+<input type="radio" name="q26" value="B">
+B. Dekorasi
+</label>
+
+<label class="option">
+<input type="radio" name="q26" value="C">
+C. Komunikasi
+</label>
+
+<label class="option">
+<input type="radio" name="q26" value="D">
+D. Instalasi
+</label>
+
+<label class="option">
+<input type="radio" name="q26" value="E">
+E. Animasi
+</label>
+</div>
+
+
+<!-- SOAL 27 -->
+<div class="question">
+<p>27. Berikut yang merupakan contoh penggunaan algoritma adalah...</p>
+
+<label class="option">
+<input type="radio" name="q27" value="A">
+A. Langkah mencuci pakaian dari awal hingga selesai
+</label>
+
+<label class="option">
+<input type="radio" name="q27" value="B">
+B. Menggambar tanpa tujuan
+</label>
+
+<label class="option">
+<input type="radio" name="q27" value="C">
+C. Bermain tanpa aturan
+</label>
+
+<label class="option">
+<input type="radio" name="q27" value="D">
+D. Menghapus semua file komputer
+</label>
+
+<label class="option">
+<input type="radio" name="q27" value="E">
+E. Mematikan komputer secara paksa
+</label>
+</div>
+
+
+<!-- SOAL 28 -->
+<div class="question">
+<p>28. Pseudocode biasanya ditulis menggunakan...</p>
+
+<label class="option">
+<input type="radio" name="q28" value="A">
+A. Bahasa sederhana yang mudah dipahami manusia
+</label>
+
+<label class="option">
+<input type="radio" name="q28" value="B">
+B. Bahasa mesin biner saja
+</label>
+
+<label class="option">
+<input type="radio" name="q28" value="C">
+C. Simbol matematika tanpa kata-kata
+</label>
+
+<label class="option">
+<input type="radio" name="q28" value="D">
+D. Gambar tanpa penjelasan
+</label>
+
+<label class="option">
+<input type="radio" name="q28" value="E">
+E. Bahasa yang tidak memiliki aturan
+</label>
+</div>
+
+
+<!-- SOAL 29 -->
+<div class="question">
+<p>29. Tujuan dekomposisi dalam berpikir komputasional adalah...</p>
+
+<label class="option">
+<input type="radio" name="q29" value="A">
+A. Memecah masalah besar menjadi bagian yang lebih kecil
+</label>
+
+<label class="option">
+<input type="radio" name="q29" value="B">
+B. Membuat masalah menjadi lebih sulit
+</label>
+
+<label class="option">
+<input type="radio" name="q29" value="C">
+C. Menghilangkan seluruh informasi
+</label>
+
+<label class="option">
+<input type="radio" name="q29" value="D">
+D. Mengacak langkah penyelesaian
+</label>
+
+<label class="option">
+<input type="radio" name="q29" value="E">
+E. Menambah jumlah masalah
+</label>
+</div>
+
+
+<!-- SOAL 30 -->
+<div class="question">
+<p>30. Mengecek jadwal pelajaran dan tugas sebelum berangkat sekolah merupakan contoh...</p>
+
+<label class="option">
+<input type="radio" name="q30" value="A">
+A. Perencanaan untuk menyelesaikan masalah
+</label>
+
+<label class="option">
+<input type="radio" name="q30" value="B">
+B. Mengabaikan masalah
+</label>
+
+<label class="option">
+<input type="radio" name="q30" value="C">
+C. Kerusakan sistem
+</label>
+
+<label class="option">
+<input type="radio" name="q30" value="D">
+D. Kesalahan komputer
+</label>
+
+<label class="option">
+<input type="radio" name="q30" value="E">
+E. Konversi bilangan
+</label>
+</div>
+
+
+<!-- TOMBOL KIRIM -->
+<br>
+
+<button type="button" onclick="kirimJawaban()">
+Kirim Jawaban
+</button>
+
+</form>
+
+<div id="result"></div>
+
+</div>
+
+<script>
+
+// ==============================
+// KUNCI JAWABAN
+// ==============================
+
+const kunci = {
+    q1: "C",
+    q2: "A",
+    q3: "B",
+    q4: "C",
+    q5: "B",
+    q6: "A",
+    q7: "A", // sudah diperbaiki
+    q8: "B",
+    q9: "B",
+    q10: "A",
+    q11: "C",
+    q12: "B",
+    q13: "B",
+    q14: "B",
+    q15: "A",
+    q16: "B",
+    q17: "B",
+    q18: "A",
+    q19: "A",
+    q20: "A",
+    q21: "A",
+    q22: "A",
+    q23: "B",
+    q24: "A",
+    q25: "A",
+    q26: "A",
+    q27: "A",
+    q28: "A",
+    q29: "A",
+    q30: "A"
+};
+
+
+// ==============================
+// URL GOOGLE APPS SCRIPT
+// Ganti dengan URL Web App Anda
+// ==============================
+
+const scriptURL = 
+https://script.google.com/macros/s/AKfycbw80Uvua5XfajnoDQrE0nY8c1rx4jrIAIYDf2CfvtaK90cRtKcSEBPiM-eSRdC93fbv/exec;
+
+
+// ==============================
+// FUNGSI KIRIM JAWABAN
+// ==============================
+
+async function kirimJawaban() {
+
+    let nama = document.getElementById("nama").value.trim();
+    let kelas = document.getElementById("kelas").value.trim();
+
+
+    // Validasi identitas
+    if (nama === "" || kelas === "") {
+        alert("Nama dan kelas harus diisi!");
+        return;
+    }
+
+
+    let data = {
+        nama: nama,
+        kelas: kelas,
+        waktu: new Date().toLocaleString("id-ID")
+    };
+
+
+    let benar = 0;
+
+
+    // Membaca semua jawaban
+    for (let nomor in kunci) {
+
+        let pilihan = document.querySelector(
+            `input[name="${nomor}"]:checked`
+        );
+
+
+        if (pilihan) {
+
+            data[nomor] = pilihan.value;
+
+
+            if (pilihan.value === kunci[nomor]) {
+                benar++;
+            }
+
+        } else {
+
+            data[nomor] = "-";
+
+        }
+    }
+
+
+    // Hitung nilai
+    let nilai = Math.round(
+        (benar / 30) * 100
+    );
+
+
+    data.nilai = nilai;
+
+
+    // Tampilkan hasil
+    document.getElementById("result").innerHTML =
+    `
+    <hr>
+    <h3>HASIL UJIAN</h3>
+    Nama : ${nama}<br>
+    Kelas : ${kelas}<br>
+    Jawaban benar : ${benar} dari 30 soal<br>
+    Nilai akhir : <b>${nilai}</b>
+    `;
+
+
+    // Nonaktifkan tombol agar tidak terkirim dua kali
+    document.querySelector("button").disabled = true;
+    document.querySelector("button").innerText =
+    "Jawaban Sudah Dikirim";
+
+
+    // Kirim ke Google Spreadsheet
+    try {
+
+        await fetch(scriptURL, {
+
+            method: "POST",
+
+            mode: "no-cors",
+
+            headers: {
+                "Content-Type": "application/json"
+            },
+
+            body: JSON.stringify(data)
+
+        });
+
+
+        console.log("Data berhasil dikirim");
+
+
+    } catch (error) {
+
+        alert(
+            "Gagal mengirim data ke server!"
+        );
+
+        console.error(error);
+
+    }
+
+}
+
+</script>
+
+
+</body>
+
+</html>
