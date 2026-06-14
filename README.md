@@ -1,0 +1,2 @@
+# berpikirkomputasional
+Soal berpikir komputasional
